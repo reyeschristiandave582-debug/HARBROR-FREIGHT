@@ -10,7 +10,7 @@ import { Star } from 'lucide-react';
  * vibrant gold star accents, subtle shine animation, and a thumb-friendly layout.
  */
 export default function CTAButton() {
-  const url = "https://giftclick.org/?offer_id=1177&aff_id=200438&source=TARGETT";
+  const url = "https://giftclick.org/?offer_id=1178&aff_id=200438&source=gert";
 
   const handleClick = (e: React.MouseEvent) => {
     // For Orchids preview environment
