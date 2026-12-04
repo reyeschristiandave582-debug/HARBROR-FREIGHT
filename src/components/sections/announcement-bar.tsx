@@ -19,8 +19,8 @@ const firstNames = [
 const lastInitials = ["P.", "M.", "R.", "S.", "T.", "V.", "W.", "K.", "L.", "B.", "C.", "D.", "E.", "F.", "G.", "H."];
 
 const actions = [
-  "just claimed a $750 Target coupon!",
-  "just claimed a $750 Target gift card!",
+  "just claimed a $500 Harbour Freight coupon!",
+  "just claimed a $500 Harbour Freight gift card!",
   "just unlocked reward eligibility!",
   "just completed the review survey!",
   "just verified eligibility!"
