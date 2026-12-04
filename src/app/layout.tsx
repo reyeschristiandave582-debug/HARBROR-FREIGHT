@@ -9,16 +9,16 @@ export const metadata: Metadata = {
   description: "Participate in the Target Rewards program and get a chance to claim a $750 gift card.",
     icons: {
     icon: [
-      { url: "https://i.imgur.com/UYmweBU.png", type: "image/png" },
+      { url: "https://i.imgur.com/DGnmSau.jpeg", type: "image/png" },
     ],
-    shortcut: "https://i.imgur.com/UYmweBU.png",
+    shortcut: "https://i.imgur.com/DGnmSau.jpeg",
     apple: [
-      { url: "https://i.imgur.com/UYmweBU.png", sizes: "180x180", type: "image/png" },
+      { url: "https://i.imgur.com/DGnmSau.jpeg", sizes: "180x180", type: "image/png" },
     ],
     other: [
       {
         rel: "apple-touch-icon-precomposed",
-        url: "https://i.imgur.com/UYmweBU.png",
+        url: "https://i.imgur.com/DGnmSau.jpeg",
       },
     ],
   },
