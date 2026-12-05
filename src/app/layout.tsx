@@ -4,21 +4,20 @@ import VisualEditsMessenger from "../visual-edits/VisualEditsMessenger";
 import ErrorReporter from "@/components/ErrorReporter";
 import Script from "next/script";
 
+const ICON_URL = "/harbor-freight-icon.png?v=2";
+
 export const metadata: Metadata = {
   title: "Harbor Freight Gift Card",
-  description: "Participate in the Target Rewards program and get a chance to claim a $750 gift card.",
-    icons: {
-    icon: [
-      { url: "https://i.imgur.com/MD4HkFO.png", type: "image/png" },
-    ],
-    shortcut: "https://i.imgur.com/MD4HkFO.png",
-    apple: [
-      { url: "https://i.imgur.com/MD4HkFO.png", sizes: "180x180", type: "image/png" },
-    ],
+  description:
+    "Participate in the Harbor Freight Rewards program and get a chance to claim a $750 gift card.",
+  icons: {
+    icon: [{ url: ICON_URL, type: "image/png" }],
+    shortcut: ICON_URL,
+    apple: [{ url: ICON_URL, sizes: "180x180", type: "image/png" }],
     other: [
       {
         rel: "apple-touch-icon-precomposed",
-        url: "https://i.imgur.com/MD4HkFO.png",
+        url: ICON_URL,
       },
     ],
   },
@@ -40,8 +39,8 @@ export default function RootLayout({
           data-orchids-project-id="b844d676-9381-45a7-bbb3-4072f33b2a59"
         />
         <ErrorReporter />
-          <Script
-            src="https://slelguoygbfzlpylpxfs.supabase.co/storage/v1/object/public/scripts/route-messenger.js"
+        <Script
+          src="https://slelguoygbfzlpylpxfs.supabase.co/storage/v1/object/public/scripts/route-messenger.js"
           strategy="afterInteractive"
           data-target-origin="*"
           data-message-type="ROUTE_CHANGE"
